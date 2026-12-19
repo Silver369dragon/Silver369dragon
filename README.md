@@ -8,11 +8,17 @@
   </a>
 </p>
 
-## Now
+I’m Akira, a full-stack software engineer. I build AI-powered automation workflows and research AI agent harnesses, focusing on how agents choose tools, respond to feedback, and decide when a task is done.
 
-I build full-stack tools around web platforms, backend services, automation workflows, and applied AI experiments.
+## Selected Projects
 
-My current direction is shifting toward agent memory, environment feedback, and interfaces that make AI behavior easier to inspect. Long term, I am interested in the overlap between computer science, cognition, adaptive systems, and neuroscience-informed AI.
+### [Operation Zero](https://github.com/Yu-Cheng314/Web-vulnerability-academy)
+
+We developed a web security training platform. I built the initial backend and developed the onboarding flow and advanced lab interfaces. I also contributed to the paper and gave our team’s oral presentation at TANET 2026.
+
+### [Astro Hiyoko](https://github.com/Silver369dragon/nasahackathon2026)
+
+I built the crew health monitoring app for our NASA Space Apps prototype and integrated it into an interactive 3D spacecraft demo. I added an interactive body map, radiation monitoring, and playback of simulated sensor data.
 
 ## Research Direction
 
@@ -22,10 +28,9 @@ I am currently thinking about three questions:
 - What kind of feedback helps an agent recover from mistakes instead of repeating them?
 - How can software interfaces make context, attention, and adaptation easier to observe?
 
-## Work
+Long term, I am interested in the overlap between computer science, cognition, adaptive systems, and neuroscience-informed AI.
 
-**Operation Zero**<br>
-A web vulnerability learning platform built around progressive labs, containerized challenge environments, and security training flows. The work combines web engineering with hands-on security education.
+## Other Work
 
 **EchoScribe** `private project`<br>
 A speech transcription and summarization system using ASR, speaker diarization, and LLM-based text processing. Publicly, I describe this at the system level only because the repository and context are private.
